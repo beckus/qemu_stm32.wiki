@@ -1,1 +1,1 @@
-[http://beckus.github.io/qemu_stm32/]
+http://beckus.github.io/qemu_stm32/
