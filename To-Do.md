@@ -3,4 +3,8 @@
 * Incorporate patch detailed here: https://devel.rtems.org/wiki/TBR/BSP/STM32F105
 
 # Wish List
-* Under construction...
+* Convert STM32 to QOM framework. Make Cortex M3 into a device and have the STM32 device extend it.
+  Also make NVIC into a device (as well as all other peripherals).  This would require changing
+  the Stellaris chip as well.  When done, the entire microntroller would be browsable in the
+  device tree (and ultimately controllable via the tree as well).
+* Write a QOM clock device (I started this in the stm32_clock branch).
