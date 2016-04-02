@@ -17,3 +17,4 @@
     These for example could be used to manually control a timer - the timer could be paused and
     then triggered from within a unit test so that a device can be tested
     in a deterministic manner.
+* Look into pulling in code from the Pebble QEMU emulator.
